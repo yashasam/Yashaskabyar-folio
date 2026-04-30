@@ -1,0 +1,27 @@
+# Environment files
+.env
+.env.local
+.env.*.local
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Build and dependency files
+node_modules/
+dist/
+build/
+*.log
+
+# Prepros config (local build tool)
+prepros-6.config
+
+# Cache files
+.cache/
+
+# OS files
+Thumbs.db
