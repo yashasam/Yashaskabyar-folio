@@ -1,6 +1,4 @@
 {
-  "buildCommand": "",
-  "framework": "static",
   "cleanUrls": false,
   "trailingSlash": false,
   "headers": [
